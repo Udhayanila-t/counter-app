@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div id="wrap">
+    <h1 id =input>0</h1>
+    <button id = increase>increase</button>
+    <button id = decrease>decrease</button>
+    <button id = reset>reset</button>
+</div>
+<script>
+let input = document.getElementById("input")
+let increase = document.getElementById("increase")
+let decrease = document.getElementById("decrease")
+let getreset = document.getElementById("reset")
+increase.addEventListener("click",increaseval)
+decrease.addEventListener("click",decreaseval)
+reset.addEventListener("click",resetval)
+let count = 0
+function increaseval(){
+    count = count + 1
+    input.innerHTML= count
+    if(count>0)
+    document.body.style.backgroundColor = "green"
+
+}
+function decreaseval(){
+    count = count - 1
+    input.innerHTML= count
+    if(count<0)
+    document.body.style.backgroundColor = "red"
+}
+function resetval(){
+    count = 0
+    input.innerHTML= count
+    if(count==0)
+    document.body.style.backgroundColor = "white"
+}
+
+</script>
+</body>
+</html>

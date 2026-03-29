@@ -1,0 +1,25 @@
+body{
+    background: #619ebd;
+    text-align: center;
+    margin-top: 100px;
+}
+#wrap{
+    width: 300px;
+    background: #efeeee;
+    padding: 30px;
+    border:solid #000;
+    text-align: center;
+    margin: auto;
+}
+#increase{
+    color: green;
+    background-color: #000;
+}
+#decrease{
+    color: rgb(210, 42, 42);
+    background-color: #000;
+}
+#reset{
+    color: rgb(232, 232, 232);
+    background-color: #000;
+}
